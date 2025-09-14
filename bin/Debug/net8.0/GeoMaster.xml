@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GeoMaster</name>
+    </assembly>
+    <members>
+        <member name="M:GeoMaster.Controllers.CalculosController.CalcularArea(GeoMaster.DTOs.Forma2DDto)">
+            <summary>
+            Calcula a área de uma forma 2D.
+            </summary>
+            <remarks>
+            Envie no corpo da requisição um JSON com o campo "tipo" e os parâmetros da forma.
+            
+            Exemplos:
+            Para círculo:
+            {
+              "tipo": "circulo",
+              "raio": 5
+            }
+            Para retângulo:
+            {
+              "tipo": "retangulo",
+              "largura": 10,
+              "altura": 5
+            }
+            </remarks>
+        </member>
+        <member name="M:GeoMaster.Controllers.CalculosController.CalcularPerimetro(GeoMaster.DTOs.Forma2DDto)">
+            <summary>
+            Calcula o perímetro de uma forma 2D.
+            </summary>
+            <remarks>
+            Envie no corpo da requisição um JSON com o campo "tipo" e os parâmetros da forma.
+            
+            Exemplos:
+            Para círculo:
+            {
+              "tipo": "circulo",
+              "raio": 5
+            }
+            Para retângulo:
+            {
+              "tipo": "retangulo",
+              "largura": 10,
+              "altura": 5
+            }
+            </remarks>
+        </member>
+        <member name="M:GeoMaster.Controllers.CalculosController.CalcularVolume(GeoMaster.DTOs.Forma3DDto)">
+            <summary>
+            Calcula o volume de uma forma 3D.
+            </summary>
+            <remarks>
+            Envie no corpo da requisição um JSON com o campo "tipo" e os parâmetros da forma.
+            
+            Exemplo para esfera:
+            {
+              "tipo": "esfera",
+              "raio": 3
+            }
+            </remarks>
+        </member>
+        <member name="M:GeoMaster.Controllers.CalculosController.CalcularAreaSuperficial(GeoMaster.DTOs.Forma3DDto)">
+            <summary>
+            Calcula a área superficial de uma forma 3D.
+            </summary>
+            <remarks>
+            Envie no corpo da requisição um JSON com o campo "tipo" e os parâmetros da forma.
+            
+            Exemplo para esfera:
+            {
+              "tipo": "esfera",
+              "raio": 3
+            }
+            </remarks>
+        </member>
+        <member name="M:GeoMaster.Controllers.ValidacoesController.FormaContida(ContencaoDto)">
+            <summary>
+            Verifica se uma forma está contida em outra.
+            </summary>
+            <remarks>
+            Exemplo de corpo:
+            {
+              "formaExterna": { "tipo": "retangulo", "largura": 10, "altura": 10 },
+              "formaInterna": { "tipo": "circulo", "raio": 5 }
+            }
+            </remarks>
+        </member>
+    </members>
+</doc>
